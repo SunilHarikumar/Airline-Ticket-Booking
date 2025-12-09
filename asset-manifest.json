@@ -1,0 +1,43 @@
+{
+  "files": {
+    "static/js/0.cbbbf656.chunk.js": "/Airline-Ticket-Booking/static/js/0.cbbbf656.chunk.js",
+    "static/js/0.cbbbf656.chunk.js.map": "/Airline-Ticket-Booking/static/js/0.cbbbf656.chunk.js.map",
+    "main.js": "/Airline-Ticket-Booking/static/js/main.8e427aa2.chunk.js",
+    "main.js.map": "/Airline-Ticket-Booking/static/js/main.8e427aa2.chunk.js.map",
+    "runtime-main.js": "/Airline-Ticket-Booking/static/js/runtime-main.d11b74fe.js",
+    "runtime-main.js.map": "/Airline-Ticket-Booking/static/js/runtime-main.d11b74fe.js.map",
+    "static/js/3.928bb3a4.chunk.js": "/Airline-Ticket-Booking/static/js/3.928bb3a4.chunk.js",
+    "static/js/3.928bb3a4.chunk.js.map": "/Airline-Ticket-Booking/static/js/3.928bb3a4.chunk.js.map",
+    "static/js/4.71d177cc.chunk.js": "/Airline-Ticket-Booking/static/js/4.71d177cc.chunk.js",
+    "static/js/4.71d177cc.chunk.js.map": "/Airline-Ticket-Booking/static/js/4.71d177cc.chunk.js.map",
+    "static/js/5.02da911e.chunk.js": "/Airline-Ticket-Booking/static/js/5.02da911e.chunk.js",
+    "static/js/5.02da911e.chunk.js.map": "/Airline-Ticket-Booking/static/js/5.02da911e.chunk.js.map",
+    "static/js/6.0da2609d.chunk.js": "/Airline-Ticket-Booking/static/js/6.0da2609d.chunk.js",
+    "static/js/6.0da2609d.chunk.js.map": "/Airline-Ticket-Booking/static/js/6.0da2609d.chunk.js.map",
+    "index.html": "/Airline-Ticket-Booking/index.html",
+    "precache-manifest.ced43b8e526ffaf17d799071cb893646.js": "/Airline-Ticket-Booking/precache-manifest.ced43b8e526ffaf17d799071cb893646.js",
+    "service-worker.js": "/Airline-Ticket-Booking/service-worker.js",
+    "static/js/0.cbbbf656.chunk.js.LICENSE.txt": "/Airline-Ticket-Booking/static/js/0.cbbbf656.chunk.js.LICENSE.txt",
+    "static/js/3.928bb3a4.chunk.js.LICENSE.txt": "/Airline-Ticket-Booking/static/js/3.928bb3a4.chunk.js.LICENSE.txt",
+    "static/media/a320.glb": "/Airline-Ticket-Booking/static/media/a320.999bd52b.glb",
+    "static/media/icon-arrow-left.3e1a9265.svg": "/Airline-Ticket-Booking/static/media/icon-arrow-left.3e1a9265.svg",
+    "static/media/icon-arrow-right-thin.445a84bf.svg": "/Airline-Ticket-Booking/static/media/icon-arrow-right-thin.445a84bf.svg",
+    "static/media/icon-bag.2e566cca.svg": "/Airline-Ticket-Booking/static/media/icon-bag.2e566cca.svg",
+    "static/media/icon-check.40528ada.svg": "/Airline-Ticket-Booking/static/media/icon-check.40528ada.svg",
+    "static/media/icon-delete.89eb732c.svg": "/Airline-Ticket-Booking/static/media/icon-delete.89eb732c.svg",
+    "static/media/icon-edit.3a35c6b7.svg": "/Airline-Ticket-Booking/static/media/icon-edit.3a35c6b7.svg",
+    "static/media/icon-error.fd2212a9.svg": "/Airline-Ticket-Booking/static/media/icon-error.fd2212a9.svg",
+    "static/media/icon-expand-more.3a6bff2d.svg": "/Airline-Ticket-Booking/static/media/icon-expand-more.3a6bff2d.svg",
+    "static/media/icon-flight.b4e35e73.svg": "/Airline-Ticket-Booking/static/media/icon-flight.b4e35e73.svg",
+    "static/media/icon-location.81bec562.svg": "/Airline-Ticket-Booking/static/media/icon-location.81bec562.svg",
+    "static/media/logo-wordmark.4753f87e.svg": "/Airline-Ticket-Booking/static/media/logo-wordmark.4753f87e.svg",
+    "static/media/logo.a5eea117.svg": "/Airline-Ticket-Booking/static/media/logo.a5eea117.svg",
+    "static/media/plane-type.38ebdf67.svg": "/Airline-Ticket-Booking/static/media/plane-type.38ebdf67.svg",
+    "static/media/qr-code.c78a7993.svg": "/Airline-Ticket-Booking/static/media/qr-code.c78a7993.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.d11b74fe.js",
+    "static/js/3.928bb3a4.chunk.js",
+    "static/js/main.8e427aa2.chunk.js"
+  ]
+}
